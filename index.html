@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Grupo Garcia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#f7f8fc;
+      color:#1f2937;
+    }
+
+    header{
+      background:white;
+      padding:40px 20px;
+      text-align:center;
+      box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .logo{
+      width:110px;
+      margin-bottom:15px;
+    }
+
+    header h1{
+      font-size:40px;
+      color:#1e3a5f;
+    }
+
+    header p{
+      color:#6b7280;
+      margin-top:10px;
+      max-width:700px;
+      margin-inline:auto;
+    }
+
+    .empresas{
+      max-width:1200px;
+      margin:50px auto;
+      padding:20px;
+
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      padding:30px 25px;
+      transition:0.3s;
+      box-shadow:0 5px 20px rgba(0,0,0,0.06);
+      border:1px solid #eef0f5;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      box-shadow:0 12px 30px rgba(0,0,0,0.12);
+    }
+
+    .icone{
+      font-size:45px;
+      margin-bottom:15px;
+    }
+
+    .card h2{
+      color:#1e3a5f;
+      margin-bottom:10px;
+      font-size:24px;
+    }
+
+    .card p{
+      color:#6b7280;
+      font-size:15px;
+      line-height:1.6;
+      margin-bottom:25px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 20px;
+      border-radius:12px;
+      text-decoration:none;
+      background:#1e3a5f;
+      color:white;
+      font-weight:500;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#29548a;
+    }
+
+    .sobre{
+      max-width:1000px;
+      margin:50px auto;
+      padding:20px;
+      text-align:center;
+    }
+
+    .sobre h2{
+      font-size:34px;
+      margin-bottom:15px;
+      color:#1e3a5f;
+    }
+
+    .sobre p{
+      color:#6b7280;
+      line-height:1.8;
+    }
+
+    footer{
+      background:#1e3a5f;
+      color:white;
+      text-align:center;
+      padding:25px;
+      margin-top:60px;
+    }
+
+    @media(max-width:768px){
+      header h1{
+        font-size:30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <img src="logo.png" alt="Grupo Garcia" class="logo">
+
+    <h1>GRUPO GARCIA</h1>
+
+    <p>
+      Criando soluções em diversos setores:
+      Advocacia, Terraplanagem, Comércio e Transportes,
+      Mineração, Agropecuária e Tecnologia.
+    </p>
+  </header>
+
+  <section class="sobre">
+    <h2>Quem Somos</h2>
+
+    <p>
+      O Grupo Garcia atua em diferentes áreas estratégicas,
+      oferecendo soluções modernas, profissionais e eficientes.
+      Nosso objetivo é conectar inovação, confiança e crescimento
+      em cada empresa do grupo.
+    </p>
+  </section>
+
+  <section class="empresas">
+
+    <div class="card">
+      <div class="icone">⚖️</div>
+
+      <h2>Advocacia</h2>
+
+      <p>
+        Serviços jurídicos especializados,
+        consultoria empresarial e suporte legal.
+      </p>
+
+      <a href="https://wa.me/5577999999999" class="btn">
+        Entrar em contato
+      </a>
+    </div>
+
+    <div class="card">
+      <div class="icone">🚜</div>
+
+      <h2>Terraplanagem</h2>
+
+      <p>
+        Serviços de máquinas pesadas,
+        nivelamento e preparação de terrenos.
+      </p>
+
+      <a href="https://wa.me/5577999999999" class="btn">
+        Entrar em contato
+      </a>
+    </div>
+
+    <div class="card">
+      <div class="icone">🚛</div>
+
+      <h2>Comércio & Transportes</h2>
+
+      <p>
+        Soluções em logística, transporte e comércio regional.
+      </p>
+
+      <a href="https://wa.me/5577999999999" class="btn">
+        Entrar em contato
+      </a>
+    </div>
+
+    <div class="card">
+      <div class="icone">⛏️</div>
+
+      <h2>Mineração</h2>
+
+      <p>
+        Extração mineral e operações com responsabilidade e qualidade.
+      </p>
+
+      <a href="https://wa.me/5577999999999" class="btn">
+        Entrar em contato
+      </a>
+    </div>
+
+    <div class="card">
+      <div class="icone">🌱</div>
+
+      <h2>Agropecuária</h2>
+
+      <p>
+        Produção e desenvolvimento no setor agropecuário.
+      </p>
+
+      <a href="https://wa.me/5577999999999" class="btn">
+        Entrar em contato
+      </a>
+    </div>
+
+    <div class="card">
+      <div class="icone">💻</div>
+
+      <h2>Gnexus Tecnologia</h2>
+
+      <p>
+        Marketing digital, tecnologia,
+        automação e soluções online.
+      </p>
+
+      <a href="https://www.instagram.com/g.nexus7/" class="btn">
+        Conhecer
+      </a>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 Grupo Garcia — Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
